@@ -4,20 +4,12 @@
     {
       "src": "api/scrape.js",
       "use": "@vercel/node"
-    },
-    {
-      "src": "api/decodeNewsUrl.js",
-      "use": "@vercel/node"
     }
   ],
   "routes": [
     {
       "src": "/api/scrape",
       "dest": "api/scrape.js"
-    },
-    {
-      "src": "/api/decodeNewsUrl",
-      "dest": "api/decodeNewsUrl.js"
     }
   ]
 }

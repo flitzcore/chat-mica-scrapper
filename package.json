@@ -1,0 +1,22 @@
+{
+  "name": "turf-scrapper",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": "Lightweight Puppeteer scraper for Vercel",
+  "dependencies": {
+    "@sparticuz/chromium": "^141.0.0",
+    "axios": "^1.6.0",
+    "express": "^4.18.2",
+    "node-html-parser": "^6.1.11",
+    "puppeteer": "^23.0.0",
+    "puppeteer-core": "^24.23.0",
+    "html-to-text": "^9.0.5"
+  }
+}
